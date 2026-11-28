@@ -1,6 +1,7 @@
 import { useReducer } from "react";
 import { useNavigate } from "react-router-dom";
 import sombrero from "../assets/pngwing.comS.png";
+import "../components/layout/Home.css";
 const initialState = {
   Imagen: "",
   Nombre: "",
@@ -62,7 +63,7 @@ const Create = ({ personajes, setPersonajes, loading, error }) => {
           <img
             src={sombrero}
             alt="Sombrero seleccionador"
-            style={{ maxWidth: "600px", height: "auto", marginLeft: "350px" }}
+            className="sombrero-img"
           />
           <div className="row justify-content-center">
             <div className="col-md-6">

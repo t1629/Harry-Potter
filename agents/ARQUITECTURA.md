@@ -253,7 +253,7 @@ Harry_Potter_Page/
 - **Qué hace:**
   - Exporta por defecto la función asíncrona `fetchHp(url, options)` que hacía `fetch` a una URL y parseaba el JSON con manejo de errores.
   - Era la utilidad que `Service.js` usaba cuando la fuente era la API externa.
-- **Estado actual:** `Service.js` aún la importa (`import fetchHp`) pero **ya no la invoca** (los datos ahora vienen del JSON local). Se conserva intacta por decisión del proyecto; podría servir si en el futuro se vuelve a conectar una API real.
+- **Estado actual:** `Service.js` **ya no la importa ni la invoca** (los datos ahora vienen del JSON local). El archivo `Api.js` se conserva intacto por decisión del proyecto; podría servir si en el futuro se vuelve a conectar una API real.
 
 #### 📄 `src/service/Service.js`
 - **Capa:** Servicios de dominio (CRUD simulado).

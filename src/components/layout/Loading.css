@@ -62,3 +62,17 @@
     text-shadow: 0 0 15px #d4af37;
   }
 }
+
+/* ===== Responsive ===== */
+@media (max-width: 480px) {
+  .loading-spinner-container {
+    width: 150px;
+    height: 150px;
+  }
+  .loading-spinner {
+    border-width: 14px;
+  }
+  .loading-spinner-container h5 {
+    font-size: 1.1rem;
+  }
+}

@@ -106,6 +106,71 @@
   animation: pulse 2s infinite;
   color: #f5d142;
 }
+
+/* Sombrero del formulario de crear/editar personaje */
+.sombrero-img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .hp-main {
+    padding: 1.5rem 1rem;
+    gap: 1rem;
+  }
+  .hp-main h2.tittle-change {
+    font-size: 1.5rem;
+  }
+  .hp-main p.text-change {
+    font-size: 0.95rem;
+  }
+  .card-magica {
+    margin-bottom: 0.5rem;
+  }
+  .form-control {
+    font-size: 0.95rem;
+  }
+  .form-label {
+    font-size: 0.95rem;
+  }
+  .card-body-magica {
+    padding: 1rem;
+  }
+  .card-body-magica p {
+    font-size: 1rem;
+  }
+  .card-detail {
+    width: 100% !important;
+    max-width: 22rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hp-main {
+    padding: 1rem 0.8rem;
+  }
+  .hp-main h2.tittle-change {
+    font-size: 1.2rem;
+  }
+  .hp-main p.text-change {
+    font-size: 0.85rem;
+  }
+  .card-body-magica h3 {
+    font-size: 1.2rem;
+  }
+  .card-body-magica p {
+    font-size: 0.95rem;
+  }
+  .form-control {
+    font-size: 0.9rem;
+  }
+  .form-label {
+    font-size: 0.9rem;
+  }
+}
 .form-control {
   background: linear-gradient(135deg, #2c2c2c 0%, #1a1a1a 100%);
   color: #ffffff !important;

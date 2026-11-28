@@ -98,3 +98,30 @@
 .navbar-toggler-icon {
   background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='goldenrod' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
 }
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .hogwarts-logo {
+    height: 60px;
+  }
+  .navbar-nav {
+    gap: 0.8rem;
+  }
+  .nav-link {
+    font-size: 0.9rem;
+    padding: 0.4rem 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hogwarts-logo {
+    height: 45px;
+  }
+  .hp-navbar .container-fluid {
+    padding: 0.4rem 0.6rem;
+  }
+  .nav-link {
+    font-size: 0.85rem;
+    padding: 0.35rem 0.7rem;
+  }
+}

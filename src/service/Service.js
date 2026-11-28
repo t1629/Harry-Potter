@@ -1,4 +1,3 @@
-import fetchHp from "../service/Api";
 import personajes from "../data/Characters.json";
 
 export async function GetAll() {

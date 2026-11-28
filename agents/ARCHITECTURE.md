@@ -250,7 +250,7 @@ Harry_Potter_Page/
 - **What it does:**
   - Exports by default the async function `fetchHp(url, options)` which performed a `fetch` to a URL and parsed the JSON with error handling.
   - It was the utility `Service.js` used when the source was the external API.
-- **Current status:** `Service.js` still imports it (`import fetchHp`) but **no longer calls it** (data now comes from the local JSON). It is kept untouched by project decision; it could be useful if a real API is connected again in the future.
+- **Current status:** `Service.js` **no longer imports or calls it** (data now comes from the local JSON). The `Api.js` file is kept untouched by project decision; it could be useful if a real API is connected again in the future.
 
 #### 📄 `src/service/Service.js`
 - **Layer:** Domain services (simulated CRUD).

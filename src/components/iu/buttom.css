@@ -11,3 +11,11 @@
   border: 1px solid #946b2d;
   background: #0e1a40;
 }
+
+/* ===== Responsive ===== */
+@media (max-width: 480px) {
+  .btn-listado-read {
+    width: 100%;
+    font-size: 0.85rem;
+  }
+}

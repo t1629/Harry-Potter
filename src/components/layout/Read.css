@@ -1,5 +1,6 @@
 .card-detail {
   width: 22rem;
+  max-width: 100%;
   background: linear-gradient(
     135deg,
     rgba(245, 233, 212, 0.1) 0%,
@@ -8,4 +9,42 @@
   border: 1px solid rgba(211, 166, 37, 0.2);
   border-radius: 15px;
   color: white;
+}
+
+/* Imagen de detalle responsive (override inline) */
+.card-detail .card-img-top {
+  height: 300px !important;
+  object-fit: contain !important;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .card-detail {
+    width: 100%;
+    max-width: 20rem;
+  }
+  .card-detail .card-img-top {
+    height: 240px !important;
+  }
+  .card-detail .card-title {
+    font-size: 1.3rem;
+  }
+  .card-detail .card-text {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .card-detail {
+    max-width: 100%;
+  }
+  .card-detail .card-img-top {
+    height: 200px !important;
+  }
+  .card-detail .card-title {
+    font-size: 1.15rem;
+  }
+  .card-detail .card-text {
+    font-size: 0.9rem;
+  }
 }

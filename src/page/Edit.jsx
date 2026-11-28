@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import { useParams } from "react-router-dom";
 import Error from "../page/ErrorMessage";
 import Loading from "../components/Loading";
+import "../components/layout/Home.css";
 
 const Edit = ({ personajes, setPersonajes }) => {
   const backPage = useNavigate();

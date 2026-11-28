@@ -4,3 +4,38 @@
   min-height: 600px;
   overflow: hidden;
 }
+
+/* Imagen del mago responsive (override inline) */
+.remove-container img {
+  max-width: 100% !important;
+  height: auto !important;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .remove-container {
+    min-height: auto;
+  }
+  .remove-container .card-body-magica {
+    padding: 1rem;
+  }
+  .remove-container h3 {
+    font-size: 1.1rem;
+  }
+  .remove-container p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .remove-container .alert h2 {
+    font-size: 1rem;
+  }
+  .remove-container .alert h3 {
+    font-size: 0.9rem;
+  }
+  .remove-container .col-12 .btn {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+}
